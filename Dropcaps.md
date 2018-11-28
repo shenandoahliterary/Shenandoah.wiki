@@ -8,3 +8,6 @@ To create a dropcap:
 <span class="dropcaps">W</span>elcome to a museum of words instead of bones.
 ```
 Note that the class name is plural: dropcap**s**.
+
+The CSS stylesheet will add the dropcaps style to the letter. 
+
