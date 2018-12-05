@@ -1,0 +1,1 @@
+Poetry that requires a specific space-oriented layout can be difficult in Markdown. It would be simpler to use straight HTML and non-breaking spaces. Technically, that is supported in Markdown but the WP Markdown editor converts those entities to blank spaces whenever the post is saved. Also, accidental blank lines can create unwanted code boxes around the verse.
