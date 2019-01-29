@@ -10,4 +10,20 @@ Remove default tagline
 Set timezone (why is this not set for all new sites by default to EST?)
 Set site to development, i.e., private.
 
-During development, set site visibility to discourage search engines form indexing this site
+Need to add categories. Category IDs MUST be the same as required for the theme. VERY IMPORTANT.
+
+During development, set site visibility to discourage search engines form indexing this site.
+
+Set home page to static page. Create a page called 'home page'. Set that as the static page.
+Remove sample pages and posts. 
+
+Can there be a WP template when creating new WP network sites? There are a lot of settings to create every time a new issue is added.
+
+automatically close comments on articles older than 1 day (even though we're not using comments)
+
+Set permalinks to post name.
+
+Password protected. Settings?
+
+
+
