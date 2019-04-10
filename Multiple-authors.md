@@ -1,0 +1,3 @@
+Add custom field second_author.
+Enter last name of second author.
+Be sure to add extra author_lastname with last name of second author.
