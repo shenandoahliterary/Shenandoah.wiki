@@ -23,7 +23,7 @@ automatically close comments on articles older than 1 day (even though we're not
 
 Set permalinks to post name.
 
-Password protected. Settings?
+Password protection for the site is enabled through the plugin *Password Protected Settings*. It is found under the plugin menu in the WP dashboard.  
 
 
 
