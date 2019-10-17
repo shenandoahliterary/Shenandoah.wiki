@@ -5,3 +5,5 @@ The Shenandoah theme takes advantage of capabilities to dynamically pull the aut
 Note: CSV file must be saved as 'windows CSV' format in Excel. 
 
 Plugin will often throw an error that not all users were imported.
+
+Authors role in WP must be changed to contributor. 
