@@ -34,6 +34,6 @@ If all goes well, a green-colored box will display on the Git Version Control pa
 
 ## Troubleshooting
 
-If the new theme deploys but no style is displayed, then check the path to the CSS style.css file.
+If the new theme deploys but no style is displayed, then the site is not displaying the CSS file appropriately. Your first inclination is to check the path, which will be correct. Be sure to check the permissions on the new directory. The permissions need to be 755.
 
 
