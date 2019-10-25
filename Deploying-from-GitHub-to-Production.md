@@ -15,6 +15,11 @@ For a new issue:
 
 You may want to verify the creation of the theme directory via the file manager. 
 
+## Activating the new theme in WP
+Before any changes will be seen, the old theme must be replaced by the new theme. When cloning from an earlier ShenAleph theme to a new version, you must be sure to update the theme name in the style.css file.
+
+For the theme to appear as an option within the site, you must network enable the new theme from the network admin panel of WP. The new theme will then be listed as an option under Appearance>Themes for the new site. You may now activate that theme as the live theme.
+
 ## Configuring the deployment
 
 Now that you have successfully cloned the theme from GitHub to the server, you need to setup the process through which you will pull the updates from GitHub to the server.
