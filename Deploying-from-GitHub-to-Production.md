@@ -32,5 +32,8 @@ On the Git Version Control page in cPanel, there is a "manage" button next to th
 
 If all goes well, a green-colored box will display on the Git Version Control page of cPanel with a message that indicates success. If not, troubleshoot the error message. 
 
+## Troubleshooting
+
+If the new theme deploys but no style is displayed, then check the path to the CSS style.css file.
 
 
