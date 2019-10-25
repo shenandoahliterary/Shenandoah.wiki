@@ -15,3 +15,17 @@ For a new issue:
 
 You may want to verify the creation of the theme directory via the file manager. 
 
+## Configuring the deployment
+
+Now that you have successfully cloned the theme from GitHub to the server, you need to setup the process through which you will pull the updates from GitHub to the server.
+
+On the Git Version Control page in cPanel, there is a "manage" button next to the listing of each repository.
+
+* Select the manage button for the repository
+* Select the tab labeled Pull or Deploy
+* Select the button Update from Remote
+
+If all goes well, a green-colored box will display on the Git Version Control page of cPanel with a message that indicates success. If not, troubleshoot the error message. 
+
+
+
