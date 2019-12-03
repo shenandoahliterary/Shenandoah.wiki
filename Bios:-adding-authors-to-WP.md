@@ -12,6 +12,11 @@ Authors role in WP must be changed to contributor.
 
 Sometimes, an author needed to be added individually rather than as a batch. This can be done through the WP dashboard: Users -> all users.
 
-Then select 'add new'. On the next screen, enter the appropriate information under *add new user*
+Then select 'add new'. On the next screen, enter the appropriate information under #add new user#
+
+Create a username based on the user's first and last names.
+Enter any email address. 
+Select role as contributor.
+IMPORTANT: check the box that says skip confirmation email, add user without sending an email that requires their confirmation.
 
 
