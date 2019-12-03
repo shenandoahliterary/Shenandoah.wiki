@@ -7,3 +7,11 @@ Note: CSV file must be saved as 'windows CSV' format in Excel.
 Plugin will often throw an error that not all users were imported.
 
 Authors role in WP must be changed to contributor. 
+
+## Adding authors individually via the WP dashboard 
+
+Sometimes, an author needed to be added individually rather than as a batch. This can be done through the WP dashboard: Users -> all users.
+
+Then select 'add new'. On the next screen, enter the appropriate information under *add new user*
+
+
