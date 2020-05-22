@@ -15,4 +15,4 @@ slider transition duration 600000
 
 gutter 20
 
-Set slider title and slug
+In "misc" panel: Set slider title and slug
