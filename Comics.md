@@ -1,3 +1,8 @@
+Comics are often delivered as one PDF file or one JPG file, etc. Each frame of the comic should be separated into an individual file. Then add each image to WP via the Soliloquy plugin.
+
+
+## Dimensions
+
 Height: 1500px
 
 Uploading, display and pagination of comics are handled by the Soliloquy plugin.
