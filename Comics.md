@@ -2,6 +2,7 @@ Comics are often delivered as one PDF file or one JPG file, etc. Each frame of t
 
 
 ## Dimensions
+The Soliloquy plugin has a config panel for settings.
 
 Height: 1500px
 
