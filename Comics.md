@@ -16,3 +16,5 @@ slider transition duration 600000
 gutter 20
 
 In "misc" panel: Set slider title and slug
+
+After publishing and updating all the settings in the Soliloquy slider, that plugin will generate short codes that you can paste into the WP editor for the post containing the comics.
