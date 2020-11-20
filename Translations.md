@@ -12,3 +12,7 @@ In prose translations, the English version comes first followed by the original 
 <p class="no-indent"><em>In the original [language]</em></p>
 <p>&nbsp;</p>
 ```
+
+Tag: translation, no-indent (when applicable)
+
+custom field: translator_lastname
