@@ -1,0 +1,1 @@
+The cover art in the earlier issues of the new design has been cropped to fit specific dimensions. As of issue 70.1, we are trying a different approach of putting the artwork "full image" onto the TOC and landing pages.
