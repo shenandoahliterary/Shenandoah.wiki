@@ -13,7 +13,7 @@ For a new issue:
 * Add a repository name, e.g., ShenAleph691. 
 * Select the Create button to implement the actions.
 
-You may want to verify the creation of the theme directory via the file manager. 
+You should verify the creation of the theme directory via the file manager. In the file manager, you also will need to change the permissions of the theme directory to 755 in order to avoid a later error.
 
 ## Activating the new theme in WP
 Before any changes will be seen, the old theme must be replaced by the new theme. When cloning from an earlier ShenAleph theme to a new version, you must be sure to update the theme name in the style.css file.
