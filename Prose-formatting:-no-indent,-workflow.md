@@ -17,7 +17,7 @@ After the prose content is uploaded into WP, review each post for the following 
 
 ## Initial Sections with title/number
 
-Some prose works start with a section title or number for the initial section.
+Some prose works start with a section title or number for the initial section. 
 * If more than one author, ensure both author names display.
 * Ensure bio(s) display appropriately and are formatted correctly.
 * Adhere to any special formatting options requested by author; confer with editor if problematic.
