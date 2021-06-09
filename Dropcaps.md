@@ -1,3 +1,5 @@
+Dropcaps are added to the first letter of every prose work.
+
 To create a dropcap:
 
 1. Go to the WP Dashboard -> Posts. Select the work you want to edit.
