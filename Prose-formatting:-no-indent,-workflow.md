@@ -11,7 +11,7 @@ After the prose content is uploaded into WP, review each post for the following 
 * Double-check that section breaks are added properly.
 * Double-check that blockspace spacing is respected.
 * Double-check that initial paragraphs following section breaks are not indented.
-* Add small caps where indicated
+* Add small caps where indicated; use custom CSS style (class="smallcaps").
 * Read over entry for any obvious errors. (Each post if proofread separately by editorial, but it's good to catch any obvious errors before sending to editorial.)
 * Ensure that accent marks and other special characters are displayed properly.
 * Ensure any epigraphs are space appropriately under entry title.
