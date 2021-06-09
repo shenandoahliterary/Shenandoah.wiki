@@ -1,0 +1,1 @@
+By default, WP adds double spacing between paragraph. A function in functions.php converts the prose to single spacing. 
