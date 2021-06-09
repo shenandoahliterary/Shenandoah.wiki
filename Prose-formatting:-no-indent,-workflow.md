@@ -14,6 +14,10 @@ After the prose content is uploaded into WP, review each post for the following 
 * Read over entry for any obvious errors. (Each post if proofread separately by editorial, but it's good to catch any obvious errors before sending to editorial.)
 * Ensure that accent marks and other special characters are displayed properly.
 * Ensure any epigraphs are space appropriately under entry title.
+
+## Initial Sections with title/number
+
+Some prose works start with a section title or number for the initial section.
 * If more than one author, ensure both author names display.
 * Ensure bio(s) display appropriately and are formatted correctly.
 * Adhere to any special formatting options requested by author; confer with editor if problematic.
