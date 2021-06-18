@@ -7,3 +7,9 @@ To ensure a blank space is inserted between stanzas, enter the following HTML in
 Stanzas should not be indented. Stanzas are wrapped in p tags. To remove the indent:
 
 `<p class="no-indent">`
+
+## Arabic poetry
+
+Copy/paste Arabic original into WP post, surround content with 
+
+`<pre class="text-right">`
