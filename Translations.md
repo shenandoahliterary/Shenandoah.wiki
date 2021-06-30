@@ -16,3 +16,7 @@ In prose translations, the English version comes first followed by the original 
 Tag: translation, no-indent (when applicable)
 
 custom field: translator_lastname
+
+## Handling multiple translators for a single work
+
+In some cases, a work is translated by two individuals working together as a team. The original translation template in PHP did not account for multiple authors. I need to adapt the multiple author coding to work on handling multiple translators. 
