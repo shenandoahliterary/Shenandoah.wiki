@@ -28,4 +28,4 @@ For multiple author, the custom field is second_author. The code for handling mu
 This should be pulled out into a function that can be called for any type of content rather than embedded directly in the content specific template. 
 
 
-What does shenAleph_filter_add_bio() do? It seems to actually add the bio?
+What does shenAleph_filter_add_bio() do? It seems to actually add the bio? But, it's looking for a custom field called add_bio. I'm not actually using that field for adding multiple authors. 
