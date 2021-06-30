@@ -24,3 +24,8 @@ In some cases, a work is translated by two individuals working together as a tea
 We're using a custom field in WP for translator_lastname to identify the translator in order to pull the bio for the bottom of the page. The relevant code of the theme is in template-parts/content-translation.php. 
 
 An example of multiple authors is the comic Tunnel https://shenandoahliterary.org/692/tunnel/ 
+For multiple author, the custom field is second_author. The code for handling multiple authors is found in template-parts/content.php
+This should be pulled out into a function that can be called for any type of content rather than embedded directly in the content specific template. 
+
+
+
