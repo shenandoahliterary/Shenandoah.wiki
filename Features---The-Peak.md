@@ -10,4 +10,4 @@ Add a syndicated source: use the URL for The Peak https://shenandoahliterary.org
 Select the correct feed.
 How to indicate which posts from The Peak to syndicate to the new issue?
 
-
+Manually create excerpt in syndicated post, include image link.
