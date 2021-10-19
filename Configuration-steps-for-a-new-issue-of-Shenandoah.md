@@ -10,7 +10,7 @@ Remove default tagline
 Set timezone (why is this not set for all new sites by default to EST?)
 Set site to development, i.e., private.
 
-Need to add categories. Category IDs MUST be the same as required for the theme. VERY IMPORTANT.
+Need to add categories. Category IDs MUST be the same as required for the theme. VERY IMPORTANT. (10/19/21: Theme should not be using category_slug rather than IDs.)
 
 During development, set site visibility to discourage search engines form indexing this site.
 
@@ -25,5 +25,6 @@ Set permalinks to post name.
 
 Password protection for the site is enabled through the plugin *Password Protected Settings*. It is found under the plugin menu in the WP dashboard.  
 
+Next step: Git: Deploying from GitHub to Production 
 
 
