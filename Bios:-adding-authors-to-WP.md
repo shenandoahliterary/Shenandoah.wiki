@@ -19,4 +19,5 @@ Enter any email address.
 Select role as contributor.
 IMPORTANT: check the box that says skip confirmation email, add user without sending an email that requires their confirmation.
 
-
+## Author names
+Author names are added into the bio text, usually at the beginning of the bio. The author names are surrounded by the strong tags.
