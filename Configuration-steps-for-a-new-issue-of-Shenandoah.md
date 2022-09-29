@@ -11,14 +11,13 @@ In new site's dashboard:
 <br>Settings -> General <br>
 * Remove default tagline
 * Set timezone (why is this not set for all new sites by default to EST?)
-<br>
+
 Settings -> Reading<br>
 * Set site to development, i.e., private. (Discourage...)
 
 
 Posts -> Categories
-<strike><br>Need to add categories. Category IDs MUST be the same as required for the theme. VERY IMPORTANT. (10/19/21: Theme should not be using category_slug rather than IDs.)</strike>
-
+<br>Need to add categories. Category IDs MUST be the same as required for the theme. VERY IMPORTANT. (10/19/21: Theme should not be using category_slug rather than IDs.)<br>
 Rename Uncategorized should be renamed as Author Note, slug as author-note
 
 During development, set site visibility to discourage search engines form indexing this site.
