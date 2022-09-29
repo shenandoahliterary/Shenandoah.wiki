@@ -12,7 +12,7 @@ In new site's dashboard:
 * Remove default tagline
 * Set timezone (why is this not set for all new sites by default to EST?)
 <br>
-Settings -> Reading
+Settings -> Reading<br>
 * Set site to development, i.e., private. (Discourage...)
 
 
