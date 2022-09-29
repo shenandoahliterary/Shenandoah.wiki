@@ -11,7 +11,7 @@ In new site's dashboard:
 <br>Settings -> General <br>
 * Remove default tagline
 * Set timezone (why is this not set for all new sites by default to EST?)
-<br> Settings -> Reading
+Settings -> Reading
 * Set site to development, i.e., private. (Discourage...)
 
 Need to add categories. Category IDs MUST be the same as required for the theme. VERY IMPORTANT. (10/19/21: Theme should not be using category_slug rather than IDs.)
