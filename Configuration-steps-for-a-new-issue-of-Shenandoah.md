@@ -21,6 +21,7 @@ Rename Uncategorized should be renamed as Author Note, slug as author-note
 
 During development, set site visibility to discourage search engines form indexing this site.
 
+Settings -> Reading<br>
 Set home page to static page. Create a page called 'home page'. Set that as the static page.
 Remove sample pages and posts. 
 
