@@ -1,4 +1,4 @@
-In WP Network Admin, create a new site:
+In WP Network Admin dashboard, create a new site:
 
 
 All sites follow the same URL/permalink scheme:
