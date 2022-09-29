@@ -15,7 +15,6 @@ In new site's dashboard:
 Settings -> Reading<br>
 * Set site to development, i.e., private. (Discourage...)
 
-
 Posts -> Categories
 <br>Need to add categories. Category IDs MUST be the same as required for the theme. VERY IMPORTANT. (10/19/21: Theme should not be using category_slug rather than IDs.)<br>
 Rename Uncategorized should be renamed as Author Note, slug as author-note
