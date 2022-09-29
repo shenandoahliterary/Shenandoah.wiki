@@ -11,11 +11,12 @@ In new site's dashboard:
 <br>Settings -> General <br>
 * Remove default tagline
 * Set timezone (why is this not set for all new sites by default to EST?)
-<p>Settings -> Reading
+<p>Settings -> Reading </p>
 * Set site to development, i.e., private. (Discourage...)
 
-Posts -> Categories
-<br>Need to add categories. Category IDs MUST be the same as required for the theme. VERY IMPORTANT. (10/19/21: Theme should not be using category_slug rather than IDs.)
+
+<strike>Posts -> Categories
+<br>Need to add categories. Category IDs MUST be the same as required for the theme. VERY IMPORTANT. (10/19/21: Theme should not be using category_slug rather than IDs.)</strike>
 
 During development, set site visibility to discourage search engines form indexing this site.
 
