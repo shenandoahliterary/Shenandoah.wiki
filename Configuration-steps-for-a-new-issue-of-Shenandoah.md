@@ -11,7 +11,8 @@ In new site's dashboard:
 <br>Settings -> General <br>
 * Remove default tagline
 * Set timezone (why is this not set for all new sites by default to EST?)
-<p>Settings -> Reading </p>
+<br>
+Settings -> Reading
 * Set site to development, i.e., private. (Discourage...)
 
 
