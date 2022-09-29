@@ -27,6 +27,7 @@ Remove sample pages and posts.
 
 Can there be a WP template when creating new WP network sites? There are a lot of settings to create every time a new issue is added.
 
+Settings -> Discussion<br>
 automatically close comments on articles older than 1 day (even though we're not using comments)
 
 Set permalinks to post name.
