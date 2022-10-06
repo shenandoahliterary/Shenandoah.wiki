@@ -13,7 +13,9 @@ Height: 1500px
 Uploading, display and pagination of comics are handled by the Soliloquy plugin.
 A Soliloquy slider is created for each comic, then the shortcode for that slider is pasted into the edit box of the appropriate post.
 
-slider dimensions 1300x1500
+template: slider dimensions 1300x1500
+but make sure that you adjust according to the comic size
+requires a bit of experimentation
 
 slider transition duration 600000
 
