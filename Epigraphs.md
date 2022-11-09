@@ -2,8 +2,8 @@ In Wordpress, type
 
 [SECTION BREAK]
 
-<blockquote>
+`<blockquote>`
 
-  <p>—<em>for Nate Klug</em>[STANZA BREAK]</p>
+  `<p>—<em>for Nate Klug</em>[STANZA BREAK]</p>`
 
-</blockquote>
+`</blockquote>`
