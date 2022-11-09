@@ -1,7 +1,7 @@
 Bios are edited really carefully, and the formatting of those edits should carry over. I’m making sure that italics in the bios go around the journal titles in the right way, not including the lowercase “the” and not including the punctuation. For example, I just reformatted Jane Satterfield’s bio to look like this (the whole thing was actually italicized, but more importantly, I wanted to be precise about how we’re treating the punctuation):
 
-```
-<strong>Jane Satterfield</strong>’s new book, <em>The Badass Brontës</em>, is a winner of the Diode Editions Book Prize and will appear in 2023. She is the recipient of a National Endowment for the Arts Literature Fellowship in poetry, the 49th Parallel Award for Poetry from <em>Bellingham Review</em>, the Ledbury Poetry Festival Prize, and more. Recent poetry and essays appear in <em>The Common</em>, <em>Ecotone</em>, <em>Orion</em>, <em>Literary Matters</em>, the <em>Missouri Review</em>, <em>Tupelo Quarterly</em>, and elsewhere. She is married to poet Ned Balbo and lives in Baltimore.
-```
+
+`<strong>Jane Satterfield</strong>’s new book, <em>The Badass Brontës</em>, is a winner of the Diode Editions Book Prize and will appear in 2023. She is the recipient of a National Endowment for the Arts Literature Fellowship in poetry, the 49th Parallel Award for Poetry from <em>Bellingham Review</em>, the Ledbury Poetry Festival Prize, and more. Recent poetry and essays appear in <em>The Common</em>, <em>Ecotone</em>, <em>Orion</em>, <em>Literary Matters</em>, the <em>Missouri Review</em>, <em>Tupelo Quarterly</em>, and elsewhere. She is married to poet Ned Balbo and lives in Baltimore.`
+
 
 The pandoc conversion should carry over the formatting from Word to HTML. If not, we may need to check the parameters used in the pandoc conversion. Or, alternatively, edit the bios in something other than Word.
