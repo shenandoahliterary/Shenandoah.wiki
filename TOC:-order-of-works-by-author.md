@@ -1,0 +1,3 @@
+When an author has multiple works in an issue, the order those works are displayed in the TOC are by "publication date". Essentially, that's just the order in which the work was entered into WordPress. To manipulate the order, change the publication date of the post in WP so that the works are in the desired "chronological" order. 
+
+For future versions, we should add a custom field that allows the editor to adjust the order of works by the same author.
