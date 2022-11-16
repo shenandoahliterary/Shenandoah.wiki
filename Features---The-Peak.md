@@ -8,6 +8,6 @@ Activate the plugin for each new issue.
 
 Add a syndicated source: use the URL for The Peak https://shenandoahliterary.org/thepeak/
 Select the correct feed.
-How to indicate which posts from The Peak to syndicate to the new issue?
+How to indicate which posts from The Peak to syndicate to the new issue? The posts are duplicated from The Peak into the current issue WP posts. The plugin does not make the features appear on the site. That is done via code in the toc. The code looks for posts with specific categories, and then pulls those categories into the features section of the TOC. 
 
 Manually create excerpt in syndicated post, include image link.
