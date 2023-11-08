@@ -1,10 +1,10 @@
 Use Pandoc:
 
-`pandoc -s "Fiction-Swamy-Tender--READY FOR WEB.docx" --no-wrap -t markdown -o swamy-tender.md`
+`pandoc -s "Fiction-Swamy-Tender--READY FOR WEB.docx" --wrap=none -t markdown -o swamy-tender.html`
 
 Files should be .docx prior to conversion.
 
-Can use the following Bash script to convert all .docx files in a directory to markdown:
+Can use the following Bash script to convert all .docx files in a directory to HTML:
 
 ```
 #!/bin/bash
@@ -14,6 +14,6 @@ echo "Script executed from ${PWD}"
 find . -iname "*.docx" | while read file
 do
   echo "converting $file ..."
-  pandoc -s "$file" --no-wrap -t markdown -o "$file.md"
+  pandoc -s "$file" --wrap=none -t markdown -o "$file.html"
 done
 ```
