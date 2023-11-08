@@ -1,6 +1,6 @@
 Use Pandoc:
 
-`pandoc -s "Fiction-Swamy-Tender--READY FOR WEB.docx" --wrap=none -t markdown -o swamy-tender.html`
+`pandoc -s "Fiction-Swamy-Tender--READY FOR WEB.docx" --wrap=none -t html -o swamy-tender.html`
 
 Files should be .docx prior to conversion.
 
@@ -14,6 +14,6 @@ echo "Script executed from ${PWD}"
 find . -iname "*.docx" | while read file
 do
   echo "converting $file ..."
-  pandoc -s "$file" --wrap=none -t markdown -o "$file.html"
+  pandoc -s "$file" --wrap=none -t html -o "$file.html"
 done
 ```
