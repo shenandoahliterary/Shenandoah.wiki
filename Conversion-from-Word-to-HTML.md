@@ -14,6 +14,6 @@ echo "Script executed from ${PWD}"
 find . -iname "*.docx" | while read file
 do
   echo "converting $file ..."
-  pandoc -s "$file" --wrap=none -t html -o "$file.html"
+  pandoc -s "$file" -t html -o "$file.html"
 done
 ```
