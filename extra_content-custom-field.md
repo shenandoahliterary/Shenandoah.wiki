@@ -1,0 +1,1 @@
+The content.php code looks for a custom field named "extra_content". If this field exists, then it will display below the bio. 
