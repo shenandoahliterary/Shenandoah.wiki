@@ -16,4 +16,8 @@ In some cases, when there needs to be a line break, the extra space that MS Word
 
 Copy/paste Arabic original into WP post, surround content with 
 
-`<pre class="text-right">`
+OBSOLETE: `<pre class="text-right">`
+
+Bootstrap 5+ uses the following:
+
+`<pre class="text-end">`
