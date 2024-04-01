@@ -8,6 +8,8 @@ Stanzas should not be indented. Stanzas are wrapped in p tags. To remove the ind
 
 `<p class="no-indent">`
 
+If an extra line break appears on the web page when there should be single spaced lines, check for any spaces after the <br> tag. Remove the extra space, and the extra line break disappears. 
+
 ## Arabic poetry
 
 Copy/paste Arabic original into WP post, surround content with 
