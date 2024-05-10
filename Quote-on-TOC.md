@@ -1,1 +1,1 @@
-The quote on the TOC page is added as a page with the custom field "add-quote-to-toc" and the value 'yes'.
+The quote on the TOC page is added as a page with the custom field "add-quote-to-toc" and the value 'yes'. Wrap the attribution in the tag <p class="text-end"></p>
