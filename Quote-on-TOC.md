@@ -1,1 +1,1 @@
-The quote on the TOC page is added as a page titled "Quote on TOC page" with the permalink "quote-on-TOC-page". 
+The quote on the TOC page is added as a page with the custom field "add-quote-to-toc" and the value 'yes'.
